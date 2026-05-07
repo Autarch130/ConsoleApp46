@@ -1,0 +1,14 @@
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\bin\Debug\net10.0\ConsoleApp46.exe
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\bin\Debug\net10.0\ConsoleApp46.deps.json
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\bin\Debug\net10.0\ConsoleApp46.runtimeconfig.json
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\bin\Debug\net10.0\ConsoleApp46.dll
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\bin\Debug\net10.0\ConsoleApp46.pdb
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\obj\Debug\net10.0\ConsoleApp46.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\obj\Debug\net10.0\ConsoleApp46.AssemblyInfoInputs.cache
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\obj\Debug\net10.0\ConsoleApp46.AssemblyInfo.cs
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\obj\Debug\net10.0\ConsoleApp46.csproj.CoreCompileInputs.cache
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\obj\Debug\net10.0\ConsoleApp46.dll
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\obj\Debug\net10.0\refint\ConsoleApp46.dll
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\obj\Debug\net10.0\ConsoleApp46.pdb
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\obj\Debug\net10.0\ConsoleApp46.genruntimeconfig.cache
+C:\Users\1uke\source\repos\ConsoleApp46\ConsoleApp46\obj\Debug\net10.0\ref\ConsoleApp46.dll
